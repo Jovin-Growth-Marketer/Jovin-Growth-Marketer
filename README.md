@@ -2,7 +2,9 @@
 
 I'm a B2B growth marketer in Chennai, open to relocation. I build the follow-up systems that turn B2B interest into sales conversations: email nurture, lead qualification, landing pages and SEO.
 
-**Start here:** [growth-marketing-portfolio](https://github.com/Jovin-Design/growth-marketing-portfolio) has four case studies and a small demo of my lead-nurture rules.
+**Portfolio website:** [jovin-growth-marketing.vercel.app](https://jovin-growth-marketing.vercel.app)
+
+**Project files:** [growth-marketing-portfolio](https://github.com/Jovin-Design/growth-marketing-portfolio) has four case studies and a small demo of my lead-nurture rules.
 
 How I take a lead from form to sales: **Lead → MAL → MQL → SAL → SQL**
 
